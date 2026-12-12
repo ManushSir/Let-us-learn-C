@@ -10,7 +10,7 @@ int main()
 int marks[4];
 int n = sizeof(marks)/sizeof(marks[0]);
 int sum=0;
-float avg;
+float avg;/*Find the average*/
 printf("This is marks average for your students grade");
 printf("\nPlease enter marks of your Science Grade: ");
 scanf("%d",&marks[0]);
