@@ -11,7 +11,7 @@ int main()
 {
 int a,b,i;
 printf("\nWe are about to check the number is big or small");
-for(i=0;i<=5;i++){
+for(i=0;i<=LOOP;i++){
 printf("\n please enter the first number:");
 scanf("%d",&a);
 printf("\n please enter second number:");
